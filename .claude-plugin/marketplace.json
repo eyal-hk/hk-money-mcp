@@ -10,9 +10,10 @@
   "plugins": [
     {
       "name": "hk-money",
+      "displayName": "HK Money",
       "source": "./",
       "description": "View company reports, metrics and published meetings with your HK website permissions.",
-      "version": "1.3.0"
+      "version": "1.3.1"
     }
   ]
 }
