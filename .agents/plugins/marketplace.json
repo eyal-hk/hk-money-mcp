@@ -1,0 +1,20 @@
+{
+  "name": "hk-money-mcp",
+  "interface": {
+    "displayName": "HK Money"
+  },
+  "plugins": [
+    {
+      "name": "hk-money",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "category": "Finance",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    }
+  ]
+}
