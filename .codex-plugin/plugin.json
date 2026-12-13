@@ -1,0 +1,35 @@
+{
+  "name": "hk-money",
+  "description": "View your company reports, track metrics, read published meeting summaries and manage your own tasks. Ask for a chart when you want a visual breakdown. Sign in with your HK account. Your website permissions determine which records and actions are available.",
+  "version": "1.3.0",
+  "author": {
+    "name": "HK Money",
+    "email": "info@hak.co.il",
+    "url": "https://hak.co.il"
+  },
+  "homepage": "https://admin.hak.co.il/ai-connections/help",
+  "interface": {
+    "displayName": "HK Money",
+    "shortDescription": "Company reports and metrics",
+    "longDescription": "View your company reports, track metrics, read published meeting summaries and manage your own tasks. Ask for a chart when you want a visual breakdown. Sign in with your HK account. Your website permissions determine which records and actions are available.",
+    "developerName": "HK Money",
+    "category": "Finance",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://admin.hak.co.il/ai-connections/help",
+    "privacyPolicyURL": "https://admin.hak.co.il/ai-connections/privacy",
+    "defaultPrompt": [
+      "אילו חברות זמינות לי?",
+      "מה סיכמנו בפגישה האחרונה?",
+      "מה היעד ומה הביצוע של מדד המכירות בחודש הנוכחי?"
+    ],
+    "brandColor": "#073C61",
+    "composerIcon": "./logo.png",
+    "logo": "./logo.png",
+    "termsOfServiceURL": "https://admin.hak.co.il/ai-connections/terms",
+    "supportURL": "https://admin.hak.co.il/ai-connections/help"
+  },
+  "mcpServers": "./desktop.json"
+}
