@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "il.co.hak.api/hk-money",
+  "title": "HK Money",
+  "description": "View company reports, metrics and published meetings with your HK website permissions.",
+  "version": "1.3.0",
+  "websiteUrl": "https://admin.hak.co.il/ai-connections/help",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.hak.co.il/mcp"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "hk-money": {
+      "url": "https://api.hak.co.il/mcp",
+      "oauth": {
+        "clientId": "hk-desktop-mcp",
+        "redirectUri": "http://127.0.0.1:8769/oauth/callback",
+        "oauthScopes": [
+          "hk.read",
+          "hk.write"
+        ]
+      }
+    }
+  }
+}

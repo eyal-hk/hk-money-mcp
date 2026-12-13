@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "hk-money": {
+      "type": "http",
+      "url": "https://api.hak.co.il/mcp",
+      "oauthClientId": "hk-vscode"
+    }
+  }
+}

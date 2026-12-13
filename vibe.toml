@@ -1,0 +1,10 @@
+[[mcp_servers]]
+name = "hk-money"
+transport = "streamable-http"
+url = "https://api.hak.co.il/mcp"
+
+[mcp_servers.auth]
+type = "oauth"
+client_id = "hk-vibe-cli"
+redirect_port = 47823
+scopes = ["hk.read","hk.write"]

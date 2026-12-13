@@ -1,0 +1,10 @@
+{
+  "hk-money": {
+    "type": "http",
+    "url": "https://api.hak.co.il/mcp",
+    "oauth": {
+      "clientId": "hk-claude-code",
+      "callbackPort": 8767
+    }
+  }
+}

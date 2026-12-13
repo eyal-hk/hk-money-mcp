@@ -1,0 +1,19 @@
+{
+  "name": "hk-money",
+  "version": "1.3.0",
+  "description": "View company reports, metrics and published meetings with your HK website permissions.",
+  "mcpServers": {
+    "hk-money": {
+      "httpUrl": "https://api.hak.co.il/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "hk-gemini-cli",
+        "redirectUri": "http://127.0.0.1:8765/oauth/callback",
+        "scopes": [
+          "hk.read",
+          "hk.write"
+        ]
+      }
+    }
+  }
+}
