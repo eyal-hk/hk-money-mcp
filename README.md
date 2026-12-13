@@ -8,7 +8,7 @@ This repository contains public installation settings. A HK Money account and si
 
 ## Install
 
-* [Add to Kiro](https://kiro.dev/launch/mcp/add?name=HK%20Money&config=%7B%22url%22%3A%22https%3A%2F%2Fapi.hak.co.il%2Fmcp%22%2C%22oauth%22%3A%7B%22clientId%22%3A%22hk-desktop-mcp%22%2C%22redirectUri%22%3A%22http%3A%2F%2F127.0.0.1%3A8769%2Foauth%2Fcallback%22%2C%22oauthScopes%22%3A%5B%22hk.read%22%2C%22hk.write%22%5D%7D%7D) or merge [kiro.json](kiro.json) into your MCP settings.
+* [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=HK%20Money&config=%7B%22url%22%3A%22https%3A%2F%2Fapi.hak.co.il%2Fmcp%22%2C%22oauth%22%3A%7B%22clientId%22%3A%22hk-desktop-mcp%22%2C%22redirectUri%22%3A%22http%3A%2F%2F127.0.0.1%3A8769%2Foauth%2Fcallback%22%2C%22oauthScopes%22%3A%5B%22hk.read%22%2C%22hk.write%22%5D%7D%7D) or merge [kiro.json](kiro.json) into your MCP settings.
 * [Add to Cursor](https://cursor.com/install-mcp?name=hk-money&config=eyJ1cmwiOiJodHRwczovL2FwaS5oYWsuY28uaWwvbWNwIiwiYXV0aCI6eyJDTElFTlRfSUQiOiJoay1jdXJzb3IiLCJzY29wZXMiOlsiaGsucmVhZCIsImhrLndyaXRlIl19fQ%3D%3D) or merge [mcp.json](mcp.json) into your Cursor settings.
 * **Claude** — Open Customize → Connectors → Add custom connector. Use the server URL above, then connect in the browser. For **Claude Code**, merge [claude-code.json](claude-code.json) into your project's `.mcp.json` and authenticate from `/mcp`.
 * **Gemini CLI** — Run `gemini extensions install https://github.com/eyal-hk/hk-money-mcp`. In Gemini CLI, run `/mcp auth hk-money`.
