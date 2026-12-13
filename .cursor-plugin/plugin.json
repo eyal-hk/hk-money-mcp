@@ -1,0 +1,12 @@
+{
+  "name": "hk-money",
+  "version": "1.3.0",
+  "description": "View company reports, metrics and published meetings with your HK website permissions.",
+  "author": {
+    "name": "HK Money",
+    "email": "info@hak.co.il"
+  },
+  "homepage": "https://admin.hak.co.il/ai-connections/help",
+  "logo": "logo.png",
+  "mcpServers": "mcp.json"
+}
