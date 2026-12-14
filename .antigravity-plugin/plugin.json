@@ -1,0 +1,24 @@
+{
+  "name": "hk-money",
+  "displayName": "HK Money",
+  "description": "Review HK company reports, follow metric trends and upcoming meetings, and manage your own tasks within your existing website permissions.",
+  "suggestedPrompts": [
+    "Which HK companies can I access?",
+    "Show my upcoming meetings this week",
+    "Show the latest trend for my sales metric"
+  ],
+  "author": {
+    "name": "HK Money",
+    "url": "https://hak.co.il"
+  },
+  "keywords": [
+    "finance",
+    "reports",
+    "meetings",
+    "tasks"
+  ],
+  "version": "1.0.0",
+  "logo": "logo.png",
+  "homepage": "https://admin.hak.co.il/ai-connections/help#install",
+  "repository": "https://github.com/eyal-hk/hk-money-mcp"
+}
