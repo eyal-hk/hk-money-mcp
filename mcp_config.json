@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "hk-money": {
+      "url": "https://api.hak.co.il/mcp"
+    }
+  }
+}
